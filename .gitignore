@@ -1,1 +1,10 @@
 *.rar
+Library/
+Temp/
+Logs/
+obj/
+.vs/
+MemoryCaptures/
+UserSettings/
+Builds/
+*.unitypackage/
